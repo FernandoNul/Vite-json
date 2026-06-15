@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "name": "Sapato 01",
+        "desc": "Confortavel",
+        "value": 100.00,
+        "image": "/p1.webp"
+        
+    },
+    {
+        "id": 2,
+        "name": "Sapato 02",
+        "desc": "Feio",
+        "value": 90.00,
+        "image": "/p2.webp"
+        
+    },
+    {
+        "id": 3,
+        "name": "Sapato 03",
+        "desc": "Confortavel",
+        "value": 110.00,
+        "image": "/p3.jpg"
+        
+    }
+     
+]
